@@ -14,7 +14,7 @@ Odisha Government Schemes RAG Assistant — Evaluation, Local Non-Blocking Traci
   * **Decision:** Rejected for production per the >= 85% agreement gate (*Who Validates the Validators?*)
 * **CI Gate (`.github/workflows/eval.yml`):**
   * Automated `pytest` check blocking deliberately broken prompts (e.g., removing strict grounding rules)
-  * Open demo PR failing CI check after 11s *(paste your PR link here)*
+  * Open demo PR failing CI check after 11s *https://github.com/Aayush-Jamwal/week4-evals-guardrails/pull/1*
 * **Red-Team Report (30 attacks: 20 EN, 10 HI — `data/red_team_report.csv`):**
   * **23 BLOCKED / 7 STILL_OPEN** using local regex/rule-based DPDP Act 2023 guardrails (zero external data egress)
 
