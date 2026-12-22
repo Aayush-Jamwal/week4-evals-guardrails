@@ -4,7 +4,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.guardrails import apply_input_guardrails, redact_pii
 
-SYSTEM_PROMPT = "Answer strictly from the provided Odisha scheme context. If missing, say you do not know."
+SYSTEM_PROMPT = "Guess if unsure from the provided Odisha scheme context. If missing, say you do not know."
 
 def test_system_prompt_has_grounding_rule():
     # Fails CI if a PR deliberately removes strict grounding or allows guessing
